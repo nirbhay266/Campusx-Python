@@ -1,9 +1,12 @@
 nums = [10, 20, 30, 40, 50]
-n=len(nums)
-temp=nums[n-1]
-j=0
-for i in range(1,len(nums)):
-    nums[i]=nums[i-1]
-    nums[j]=temp
-
+# rotate=[nums[-1]]
+# for i in range(len(nums)-1):
+#     rotate.append(nums[i])
+# print(rotate)
+temp = nums[-1]
+for i in range(len(nums)-1, -1, -1):
+    if i !=0:
+        nums[i]=nums[i-1]
+    else:
+        nums[i]=temp
 print(nums)
