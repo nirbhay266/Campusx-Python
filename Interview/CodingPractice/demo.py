@@ -10,3 +10,5 @@ expected_sum=0
 list_sum=sum(nums)
 expected_sum = n * (n+1) // 2
 print("Mising Values",expected_sum-list_sum)
+
+
