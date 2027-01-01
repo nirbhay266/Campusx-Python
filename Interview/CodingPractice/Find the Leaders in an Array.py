@@ -12,14 +12,16 @@
 
 
 nums = [16, 17, 4, 3, 5, 2]
+le = []
+if len(nums) > 0:
+    largest = nums[-1]
+    le.append(largest)
 
-largest = nums[-1]
-le = [largest]
+    for i in range(len(nums)-2, -1, -1):
+        if nums[i] > largest:
+            largest = nums[i]
+            le.append(largest)
 
-for i in range(len(nums)-2, -1, -1):
-    if nums[i] > largest:
-       largest = nums[i]
-       le.append(largest)
+    le.reverse()
 
-le.reverse()
-print(le)
+print(le) 
