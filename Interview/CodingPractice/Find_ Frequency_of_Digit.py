@@ -8,3 +8,7 @@ while num > 0:
         count += 1
     num //= 10
 print(f"Frequency of digit {target} is: {count}")
+
+
+
+
