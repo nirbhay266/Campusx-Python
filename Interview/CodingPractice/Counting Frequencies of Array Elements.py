@@ -13,7 +13,7 @@ for key, value in freq.items():
 print(result)
 
 # Second approach
-nums = [4, 7, 4, 2, 7, 4]
+nums =[4, 1, 4, 2, 1]
 
 freq = {}
 
